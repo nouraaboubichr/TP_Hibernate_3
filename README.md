@@ -29,6 +29,8 @@ Trois projets Java Maven **indépendants**. Il faut ouvrir chaque dossier sépar
 
 Exécuter `mvn test` depuis chacun des trois dossiers. Les tests JUnit utilisent Hibernate et une base H2 en mémoire isolée, sans modifier MySQL. Pour une validation MySQL réelle, exécuter également MainTest et consulter les tables dans phpMyAdmin.
 
+<img width="615" height="326" alt="image" src="https://github.com/user-attachments/assets/3319c8a0-8ddf-433d-8151-344e4be5d9e8" />
+
 ## Choix techniques
 
 - Hibernate 5.6.15.Final et annotations javax.persistence comme dans le TP précédent.
